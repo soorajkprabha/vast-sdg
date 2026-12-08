@@ -131,5 +131,33 @@
       "basis": "20 to 41 m³ of gas per day replacing LPG (0.43 kg LPG per m³; 2.9 kg CO₂ per kg LPG)",
       "label": "9 to 19 t"
     }
+  },
+  {
+    "id": "tree-club",
+    "name": "Plus 500 Tree Club",
+    "icon": "🌳",
+    "color": "#56C02B",
+    "capacity": "+500 trees",
+    "outcome": "Planting 500 additional trees across campus zones, alongside 849 trees already counted",
+    "theme": "Green campus (Vidya Aranya)",
+    "summary": "Under the Vidya Aranya green campus programme, the institution plans to plant 500 additional trees across identified campus zones to expand the green canopy and biodiversity. The campus has 849 existing trees that have been counted for carbon sequestration. The initiative is supported by alumni and trustee sponsorship.",
+    "does": [
+      "Plants 500 additional trees across identified campus zones",
+      "Expands green canopy and campus biodiversity",
+      "Invites alumni and trustees to sponsor trees"
+    ],
+    "note": "Status: planned. The 500 trees are a target, not a completed count. The 849 existing trees were counted for carbon sequestration. No carbon-avoided estimate is made for this initiative yet.",
+    "primary": [
+      15,
+      13
+    ],
+    "secondary": [
+      11,
+      17
+    ],
+    "basis": "Afforestation and green cover (15.2) and biodiversity (15.5). Secondary: climate action through carbon sequestration by trees (13.2), campus green space (11.7) and partnership with alumni and trustees (17.17). Provisional, pending SDG/IQAC review.",
+    "co2": null,
+    "link": "https://vidyaaranya.vidyaacademy.ac.in/#initiatives",
+    "linkLabel": "Visit the Vidya Aranya website"
   }
 ]

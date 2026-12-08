@@ -7,7 +7,7 @@ const $ = (s, r = document) => r.querySelector(s);
 const page = document.body.dataset.page;
 mountLayout(page);
 
-const KEY_FIGURES = [["235 kWp", "Solar power"], ["…", "solar share of electricity"], ["50,000 LPD", "Sewage treatment"], ["11 Lakh L", "Rainwater harvesting"], ["41 m³", "Bio-gas plant"]];
+const KEY_FIGURES = [["235 kWp", "Solar power"], ["…", "solar share of electricity"], ["50,000 LPD", "Sewage treatment"], ["11 Lakh L", "Rainwater harvesting"], ["41 m³", "Bio-gas plant"], ["+500 trees", "planned, Plus 500 Tree Club"]];
 
 const views = {
   async initiatives(list) {
@@ -38,11 +38,12 @@ const views = {
     $("#init-outcome").textContent = i.outcome;
     $("#f-cap").textContent = i.capacity;
     $("#f-theme").textContent = i.theme;
-    $("#f-co2").textContent = i.co2.label;
+    if (i.co2) $("#f-co2").textContent = i.co2.label; else $("#f-co2").closest(".fact").hidden = true;
     $("#i-summary").textContent = i.summary;
     $("#i-does").innerHTML = i.does.map(d => `<li>${esc(d)}</li>`).join("");
     $("#i-note").textContent = i.note;
     if (i.id === "solar") $("#i-extra").innerHTML = `<a class="btn-primary link-btn" href="solar.html">View solar statistics</a>`;
+    if (i.link) $("#i-extra").innerHTML = `<a class="btn-primary link-btn" href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.linkLabel || "Read more")}</a>`;
     $("#i-primary").innerHTML = sdgChips(i.primary);
     $("#i-secondary").innerHTML = sdgChips(i.secondary);
     $("#i-basis").textContent = "Basis: " + i.basis;
@@ -74,7 +75,8 @@ const views = {
       <p class="muted">${esc(i.basis)}</p></article>`).join("");
   },
 
-  carbon(list) {
+  carbon(all) {
+    const list = all.filter(i => i.co2);
     const max = Math.max(...list.map(i => i.co2.hi));
     $("#co2-chart").innerHTML = list.map(i => `
       <div class="co2-row">

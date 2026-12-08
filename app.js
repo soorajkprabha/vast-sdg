@@ -25,6 +25,7 @@ function activityCard(a, i) {
   const d = a.date ? new Date(a.date) : null;
   const when = d
     ? `<time class="rec-date" datetime="${esc(a.date)}"><b>${d.getFullYear()}</b><span>${d.toLocaleDateString("en-IN", { day: "numeric", month: "short" })}</span></time>`
+    : a.status ? `<span class="rec-date"><b>${esc(a.status)}</b><span>initiative</span></span>`
     : `<span class="rec-date"><b>Facility</b><span>ongoing</span></span>`;
   return `<article class="activity record" style="--c:${primary.color}">
     ${when}

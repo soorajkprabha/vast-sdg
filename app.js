@@ -1,6 +1,6 @@
 import { SDGS, sdgOf } from "./sdgs.js";
 import { mountLayout } from "./layout.js";
-import { loadInitiatives, initiativeCard, sdgChips } from "./initiatives.js";
+import { loadInitiatives, initiativeCard, sdgChips } from "./initiatives.js?v=12081736";
 import { loadActivities, loadReports, fetchJson } from "./data.js";
 
 

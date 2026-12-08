@@ -1,7 +1,7 @@
 import { mountLayout } from "./layout.js";
 import { SDGS, sdgOf } from "./sdgs.js";
 import { loadSolar, loadGallery, fetchJson } from "./data.js";
-import { loadInitiatives, initiativeCard, sdgChips, esc } from "./initiatives.js";
+import { loadInitiatives, initiativeCard, sdgChips, esc } from "./initiatives.js?v=12081736";
 
 const $ = (s, r = document) => r.querySelector(s);
 const page = document.body.dataset.page;

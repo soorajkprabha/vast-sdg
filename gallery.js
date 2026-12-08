@@ -1,6 +1,6 @@
 import { mountLayout } from "./layout.js";
 import { loadGallery } from "./data.js";
-import { loadInitiatives, esc } from "./initiatives.js";
+import { loadInitiatives, esc } from "./initiatives.js?v=12081736";
 
 mountLayout("gallery");
 const $ = (s, r = document) => r.querySelector(s);

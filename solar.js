@@ -1,6 +1,6 @@
 import { mountLayout } from "./layout.js";
 import { loadSolar } from "./data.js";
-import { esc, sdgChips } from "./initiatives.js";
+import { esc, sdgChips } from "./initiatives.js?v=12081736";
 
 mountLayout("solar");
 const $ = (s, r = document) => r.querySelector(s);

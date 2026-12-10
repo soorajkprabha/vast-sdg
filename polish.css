@@ -19,14 +19,14 @@
   --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
   --r1:3px; --r2:6px; --r3:14px;
 }
-@media (prefers-color-scheme:dark){
+@media not all /* dark theme switched off: the site is always white */{
   :root{--bg:#0C1722;--card:#13212F;--alt:#16273A;--text:#E7EEF5;--muted:#9DB0C2;--border:#2A3C50;--rule:#2A3C50;--brand:#5DB8E8}
 }
 
 /* ---------- base ---------- */
-html{scroll-padding-top:90px}
+html{scroll-padding-top:90px;color-scheme:light}
 body,body[data-page=solar]{font-family:var(--body);font-size:1.0625rem;line-height:1.6;background:var(--bg);color:var(--text);--brand:var(--blue);--g:var(--blue)}
-@media (prefers-color-scheme:dark){body,body[data-page=solar]{--brand:#5DB8E8;--g:#5DB8E8;background:var(--bg)}}
+@media not all /* dark theme switched off: the site is always white */{body,body[data-page=solar]{--brand:#5DB8E8;--g:#5DB8E8;background:var(--bg)}}
 h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.015em;color:var(--text)}
 h1{font-size:clamp(2.3rem,5.2vw,4rem);line-height:1.04;font-weight:700;letter-spacing:-.025em}
 h2{font-size:clamp(1.6rem,2.8vw,2.2rem);line-height:1.15;font-weight:700;color:var(--text)}
@@ -52,7 +52,7 @@ a,button{transition:background-color .15s,color .15s,border-color .15s}
 #menu a{font-family:var(--body);font-weight:600;font-size:.93rem;border-radius:var(--r2);border:0;padding:9px 11px;color:var(--text)}
 #menu a:hover{background:var(--alt);color:var(--text);border:0}
 #menu a.current,#menu a.current:hover,body[data-page=solar] #menu a.current{background:var(--blue);color:#fff;box-shadow:none;border:0}
-@media (prefers-color-scheme:dark){#menu a.current,#menu a.current:hover,body[data-page=solar] #menu a.current{background:#5DB8E8;color:#07131D}}
+@media not all /* dark theme switched off: the site is always white */{#menu a.current,#menu a.current:hover,body[data-page=solar] #menu a.current{background:#5DB8E8;color:#07131D}}
 @media (max-width:1180px){nav#menu a{border-radius:var(--r2)}}
 
 /* ---------- buttons and links ---------- */
@@ -195,7 +195,7 @@ body[data-page=solar] .solar-hero .lead{color:#DCE9F3}
 body[data-page=solar] .solar-tabs{background:var(--card);box-shadow:none;border-bottom:1px solid var(--rule);backdrop-filter:none}
 body[data-page=solar] .solar-tabs button{border-radius:var(--r2);font-family:var(--body);font-weight:600;font-size:.95rem;padding:10px 16px}
 body[data-page=solar] .solar-tabs button.on{background:var(--blue);color:#fff;box-shadow:none}
-@media (prefers-color-scheme:dark){body[data-page=solar] .solar-tabs button.on{background:#5DB8E8;color:#07131D}}
+@media not all /* dark theme switched off: the site is always white */{body[data-page=solar] .solar-tabs button.on{background:#5DB8E8;color:#07131D}}
 .period-sun,.hero-orb,.hero-tag,.hero-pills,.live-dot{display:none}
 .period-panel{padding:20px}
 .section-heading{margin:44px 0 16px}
@@ -214,7 +214,7 @@ body[data-page=solar] .card .v{font-family:var(--display);font-size:1.6rem;font-
 .impact-number strong{color:#FCC30B}
 .impact-card.wide{background:var(--card);border-color:var(--rule)}
 td.good{color:#2d6b21}td.bad{color:#B3122C}
-@media (prefers-color-scheme:dark){td.good{color:#7ed957}td.bad{color:#ff7b8a}}
+@media not all /* dark theme switched off: the site is always white */{td.good{color:#7ed957}td.bad{color:#ff7b8a}}
 .compare-cards div{border-left-width:6px}
 
 /* ---------- footer: SDG ribbon on top, navy ground ---------- */
@@ -272,6 +272,6 @@ footer .ver{opacity:.6}
 .contact-card .mail-btn{margin-top:auto}
 
 /* white page background everywhere in light mode (the solar page used to be tinted green) */
-@media not (prefers-color-scheme:dark){
+@media all{
   body[data-page=solar]{--bg:#fff;background:#fff}
 }

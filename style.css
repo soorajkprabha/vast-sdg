@@ -1,5 +1,5 @@
 :root{--brand:#00689D;--bg:#fff;--alt:#f4f6f9;--text:#1f2937;--muted:#6b7280;--card:#fff;--border:#e5e7eb}
-@media (prefers-color-scheme:dark){:root{--bg:#0f172a;--alt:#111c33;--text:#e5e7eb;--muted:#9ca3af;--card:#16223d;--border:#243456;--brand:#6cc0ee}}
+@media not all /* dark theme switched off: the site is always white */{:root{--bg:#0f172a;--alt:#111c33;--text:#e5e7eb;--muted:#9ca3af;--card:#16223d;--border:#243456;--brand:#6cc0ee}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
@@ -251,7 +251,7 @@ tr.total th,tr.total td{font-weight:700;background:var(--alt)}
 .compare-cards span{color:var(--muted);font-size:.9rem}
 td.good{color:#2f7a1f;font-weight:700}
 td.bad{color:#C5192D;font-weight:700}
-@media (prefers-color-scheme:dark){td.good{color:#7ed957}td.bad{color:#ff7b8a}}
+@media not all /* dark theme switched off: the site is always white */{td.good{color:#7ed957}td.bad{color:#ff7b8a}}
 .table-wrap.short{max-height:none}
 #compare-table th small{font-weight:400;color:var(--muted)}
 #impact .stats{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
@@ -275,7 +275,7 @@ td.bad{color:#C5192D;font-weight:700}
 
 /* ===== solar dashboard (design inspired by the Vidya Solar Energy Dashboard) ===== */
 body[data-page=solar]{--g:#16834b;--gd:#0c3828;--y:#f5b82e;--line:#e0e9e2;--bg:#f3f7f4;--card:#fff;--alt:#eaf3ed;--sh:0 12px 34px rgba(19,62,43,.07);background:radial-gradient(ellipse at 8% 5%,#e2f3e8 0,transparent 32%),var(--bg);--brand:#16834b;--border:#e0e9e2}
-@media (prefers-color-scheme:dark){body[data-page=solar]{--bg:#0b1711;--card:#14261d;--alt:#183024;--line:#24392e;--border:#24392e;--g:#4fd08a;--brand:#4fd08a;--sh:0 12px 34px rgba(0,0,0,.35);background:var(--bg)}}
+@media not all /* dark theme switched off: the site is always white */{body[data-page=solar]{--bg:#0b1711;--card:#14261d;--alt:#183024;--line:#24392e;--border:#24392e;--g:#4fd08a;--brand:#4fd08a;--sh:0 12px 34px rgba(0,0,0,.35);background:var(--bg)}}
 body[data-page=solar] .solar-hero{background:linear-gradient(115deg,#0c3828,#12643d 64%,#1b7a48);color:#fff;padding:54px 0;position:relative;overflow:hidden}
 body[data-page=solar] .solar-hero::after{content:"";position:absolute;width:380px;height:380px;border:1px solid #ffffff18;border-radius:50%;right:-100px;top:-120px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff06;pointer-events:none}
 .hero-row{display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative;z-index:1}
@@ -380,7 +380,7 @@ nav a:hover{background:var(--alt);color:var(--brand);border-color:var(--border);
 nav a:focus-visible{outline:3px solid #26BDE2;outline-offset:2px}
 nav a.current,nav a.current:hover{background:linear-gradient(135deg,#00689D,#0A97D9);color:#fff;border-color:transparent;border-bottom:1px solid transparent;box-shadow:0 6px 14px rgba(0,104,157,.28);transform:none}
 body[data-page=solar] nav a.current,body[data-page=solar] nav a.current:hover{background:linear-gradient(135deg,#0f6b3e,#16834b);box-shadow:0 6px 14px rgba(22,131,75,.3)}
-@media (prefers-color-scheme:dark){nav a.current,nav a.current:hover{color:#0f172a;background:linear-gradient(135deg,#6cc0ee,#93d3f5)}body[data-page=solar] nav a.current,body[data-page=solar] nav a.current:hover{color:#06210f;background:linear-gradient(135deg,#4fd08a,#7be3a8)}}
+@media not all /* dark theme switched off: the site is always white */{nav a.current,nav a.current:hover{color:#0f172a;background:linear-gradient(135deg,#6cc0ee,#93d3f5)}body[data-page=solar] nav a.current,body[data-page=solar] nav a.current:hover{color:#06210f;background:linear-gradient(135deg,#4fd08a,#7be3a8)}}
 @media (max-width:860px){nav a{padding:12px 16px;width:100%;border-radius:12px}nav a:hover{transform:none}}
 
 .ver{opacity:.6;font-size:.8em}

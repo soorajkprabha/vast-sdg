@@ -265,3 +265,8 @@ footer .ver{opacity:.6}
 .avoid-plants small{color:var(--muted)}
 .avoid-plants b{font-family:var(--display);font-variant-numeric:tabular-nums}
 @media (max-width:760px){.avoid-grid{grid-template-columns:1fr}}
+
+/* contact cards: email buttons line up at the bottom */
+.contact-card{display:flex;flex-direction:column;align-items:flex-start}
+.contact-card .role{margin-bottom:16px}
+.contact-card .mail-btn{margin-top:auto}

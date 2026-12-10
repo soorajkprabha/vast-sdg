@@ -9,7 +9,7 @@
 @font-face{font-family:"Source Sans 3";src:url(fonts/source-sans-3-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
 
 :root{
-  --ink:#10283F; --paper:#F6F8FA; --rule:#D6DEE6;
+  --ink:#10283F; --paper:#FFFFFF; --rule:#D6DEE6;
   --blue:#00689D;   /* SDG 16 */
   --navy:#19486A;   /* SDG 17 */
   --focus:#0A97D9;  /* SDG 14 */
@@ -270,3 +270,8 @@ footer .ver{opacity:.6}
 .contact-card{display:flex;flex-direction:column;align-items:flex-start}
 .contact-card .role{margin-bottom:16px}
 .contact-card .mail-btn{margin-top:auto}
+
+/* white page background everywhere in light mode (the solar page used to be tinted green) */
+@media not (prefers-color-scheme:dark){
+  body[data-page=solar]{--bg:#fff;background:#fff}
+}

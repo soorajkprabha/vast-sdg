@@ -1449,79 +1449,65 @@
     "image": ""
   },
   {
-    "title": "Vidya NSS Volunteers earn selection for South Zone Pre-RD Camp 2027",
-    "date": "2026-11-12",
-    "sdgs": [],
-    "department": "NSS",
-    "description": "Reported on the college News & Events portal (published 2026-11-12).",
-    "outcomes": "",
-    "link": "https://news.vidyaacademy.ac.in/2026/11/12/vidya-nss-volunteers-earn-selection-for-south-zone-pre-rd-camp-2027/",
-    "image": "",
-    "verified": false
-  },
-  {
     "title": "NSS Swachhata Initiative for Coastal Cleanliness and Environmental Conservation",
-    "date": "2026-11-05",
+    "date": "2026-08-28",
     "sdgs": [
-      3,
-      13,
-      15
+      14,
+      12
     ],
     "department": "NSS",
     "description": "Reported on the college News & Events portal (published 2026-11-05).",
-    "outcomes": "",
+    "outcomes": "25 NSS volunteers cleaned Chavakkad Beach and collected about 30 kg of plastic and other non-biodegradable waste, handed over to Chavakkad Municipality; visitors were made aware of reducing plastic and littering.",
     "link": "https://news.vidyaacademy.ac.in/2026/11/05/nss-swachhata-initiative-for-coastal-cleanliness-and-environmental-conservation/",
-    "image": "",
-    "verified": false
+    "image": ""
   },
   {
     "title": "Pheonix/Punarjani – An NSS initiative to restore and rebuild hospital infrastructure",
-    "date": "2026-11-05",
+    "date": "2026-09-19",
     "sdgs": [
       3
     ],
     "department": "NSS",
     "description": "Reported on the college News & Events portal (published 2026-11-05).",
-    "outcomes": "",
+    "outcomes": "NSS volunteers repaired and serviced wheelchairs and patient beds and cleaned facilities at Wadakkanchery Taluk Hospital.",
     "link": "https://news.vidyaacademy.ac.in/2026/11/05/pheonix-punarjani-an-nss-initiative-to-restore-and-rebuild-hospital-infrastructure/",
-    "image": "",
-    "verified": false
+    "image": ""
   },
   {
     "title": "Vidya NSS Units honoured by Kerala State Blood Transfusion Council (KSBTC) for outstanding contribution to Voluntary Blood Donation",
-    "date": "2026-10-29",
+    "date": "2026-10-01",
     "sdgs": [
       3
     ],
     "department": "NSS",
     "description": "Reported on the college News & Events portal (published 2026-10-29).",
-    "outcomes": "",
+    "outcomes": "KSBTC certificate of appreciation and memento for mobilising 503 voluntary blood donors in 2025-26.",
     "link": "https://news.vidyaacademy.ac.in/2026/10/29/vidya-nss-units-honoured-by-kerala-state-blood-transfusion-council-ksbtc-for-outstanding-contribution-to-voluntary-blood-donation/",
-    "image": "",
-    "verified": false
+    "image": ""
   },
   {
     "title": "NSS Rudhirasena Blood Donation Camp on NSS Day",
-    "date": "2026-10-29",
+    "date": "2026-09-24",
     "sdgs": [
       3
     ],
     "department": "NSS",
     "description": "Reported on the college News & Events portal (published 2026-10-29).",
-    "outcomes": "",
+    "outcomes": "143 units of blood collected with Government Medical College, Thrissur, from students, faculty and staff.",
     "link": "https://news.vidyaacademy.ac.in/2026/10/29/nss-rudhirasena-blood-donation-camp-on-nss-day/",
-    "image": "",
-    "verified": false
+    "image": ""
   },
   {
     "title": "NSS Orientation Programme 2026 for newly enrolled students – An introduction to NSS activities, values and opportunities for voluntary services",
-    "date": "2026-10-29",
-    "sdgs": [],
+    "date": "2026-08-15",
+    "sdgs": [
+      4
+    ],
     "department": "NSS",
     "description": "Reported on the college News & Events portal (published 2026-10-29).",
-    "outcomes": "",
+    "outcomes": "90 newly enrolled NSS volunteers introduced to NSS values and flagship programmes.",
     "link": "https://news.vidyaacademy.ac.in/2026/10/29/nss-orientation-programme-2026-for-newly-enrolled-students-an-introduction-to-nss-activities-values-and-opportunities-for-voluntary-services/",
     "image": "",
-    "verified": false
+    "beneficiaries": 90
   }
 ]
